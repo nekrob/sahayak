@@ -1,0 +1,8 @@
+
+{
+  "name": "Sahayak - Local Service Connector",
+  "description": "A mobile-first platform connecting customers with manual labor providers in a single city, featuring one-tap job acceptance and UPI commission payments.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
